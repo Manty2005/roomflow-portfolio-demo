@@ -67,7 +67,7 @@ export const MyBookingsTab = () => {
   const getStatusBadge = (booking: Booking) => {
     const map: Record<string, { cls: string; label: string }> = {
       confirmed: { cls: 'bg-green-500/20 text-green-300 border-green-500/50', label: '已确认' },
-      approved:  { cls: 'bg-blue-500/20 text-blue-300 border-blue-500/50',   label: '已批准' },
+      approved:  { cls: 'bg-emerald-500/20 text-emerald-200 border-emerald-500/50',   label: '已批准' },
       pending:   { cls: 'bg-yellow-500/20 text-yellow-300 border-yellow-500/50', label: '待审批' },
       rejected:  { cls: 'bg-red-500/20 text-red-300 border-red-500/50',      label: '已拒绝' },
       cancelled: { cls: 'bg-gray-500/20 text-gray-400 border-gray-500/50',   label: '已取消' },
@@ -93,9 +93,9 @@ export const MyBookingsTab = () => {
               className={`px-6 py-3 rounded-xl font-medium transition-all ${
                 filter === f
                   ? 'text-white'
-                  : 'glass text-blue-300 hover:text-white'
+                  : 'glass text-emerald-200 hover:text-white'
               }`}
-              style={filter === f ? {background:'linear-gradient(135deg,#1d4ed8,#0ea5e9)',boxShadow:'0 4px 16px rgba(29,78,216,0.4)'} : {}}
+              style={filter === f ? {background:'linear-gradient(135deg,#047857,#d97706)',boxShadow:'0 4px 16px rgba(4,120,87,0.4)'} : {}}
             >
               {labels[f]}
             </button>
@@ -106,15 +106,15 @@ export const MyBookingsTab = () => {
       {/* List */}
       {loading ? (
         <div className="glass-card rounded-2xl p-12 text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto mb-4"></div>
-          <p className="text-blue-300">加载中...</p>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-emerald-500 mx-auto mb-4"></div>
+          <p className="text-emerald-200">加载中...</p>
         </div>
       ) : filteredBookings.length === 0 ? (
         <div className="glass-card rounded-2xl p-12 text-center">
-          <svg className="w-16 h-16 mx-auto mb-4 text-blue-400/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-16 h-16 mx-auto mb-4 text-amber-400/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
           </svg>
-          <p className="text-blue-300">暂无预约记录</p>
+          <p className="text-emerald-200">暂无预约记录</p>
         </div>
       ) : (
         <div className="grid gap-4">
@@ -135,7 +135,7 @@ export const MyBookingsTab = () => {
                     <h3 className={`text-xl font-bold mb-2 ${isCancelled ? 'line-through text-gray-400' : 'text-white'}`}>
                       {booking.title}
                     </h3>
-                    <div className="flex flex-wrap items-center gap-4 text-sm text-blue-200">
+                    <div className="flex flex-wrap items-center gap-4 text-sm text-emerald-100">
                       <span className="flex items-center gap-1">
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -168,7 +168,7 @@ export const MyBookingsTab = () => {
 
                 {booking.description && (
                   <div className="mb-4 p-3 rounded-xl glass">
-                    <p className="text-sm text-blue-200">{booking.description}</p>
+                    <p className="text-sm text-emerald-100">{booking.description}</p>
                   </div>
                 )}
 

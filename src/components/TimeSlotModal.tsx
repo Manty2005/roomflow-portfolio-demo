@@ -214,7 +214,7 @@ export const TimeSlotModal = ({ selectedDate, onClose, onRefresh }: TimeSlotModa
       <div className="rounded-2xl p-6 max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
         style={{ background: 'rgba(10, 20, 50, 0.97)', border: '1px solid rgba(59,130,246,0.3)', boxShadow: '0 24px 64px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.06)' }}>
 
-        <div className="h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent -mx-6 mb-5" />
+        <div className="h-px bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent -mx-6 mb-5" />
 
         {/* Header */}
         <div className="flex justify-between items-center mb-5">
@@ -222,7 +222,7 @@ export const TimeSlotModal = ({ selectedDate, onClose, onRefresh }: TimeSlotModa
             <h3 className="text-2xl font-bold text-white">
               {format(selectedDate, 'yyyy年MM月dd日 EEEE', { locale: zhCN })}
             </h3>
-            <p className="text-blue-300/70 text-sm mt-1">
+            <p className="text-emerald-200/70 text-sm mt-1">
               {isViewOnly
                 ? '过去的日期，仅查看历史预约'
                 : !canBook
@@ -259,8 +259,8 @@ export const TimeSlotModal = ({ selectedDate, onClose, onRefresh }: TimeSlotModa
 
         {loading ? (
           <div className="text-center py-12">
-            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto"></div>
-            <p className="text-blue-300 mt-4">加载中...</p>
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-emerald-500 mx-auto"></div>
+            <p className="text-emerald-200 mt-4">加载中...</p>
           </div>
         ) : (
           <div className="space-y-1">
@@ -331,7 +331,7 @@ const DarkSelect = ({ value, onChange, options }: { value: string; onChange: (v:
       <button
         type="button"
         onClick={() => setOpen(o => !o)}
-        className="w-full px-4 py-3 rounded-xl text-white text-left flex items-center justify-between border border-white/10 focus:outline-none focus:ring-1 focus:ring-blue-500/60 transition-all"
+        className="w-full px-4 py-3 rounded-xl text-white text-left flex items-center justify-between border border-white/10 focus:outline-none focus:ring-1 focus:ring-emerald-500/60 transition-all"
         style={{ background: 'rgba(255,255,255,0.06)' }}
       >
         <span>{value}</span>
@@ -351,7 +351,7 @@ const DarkSelect = ({ value, onChange, options }: { value: string; onChange: (v:
               onClick={() => { onChange(opt); setOpen(false); }}
               className={`w-full px-4 py-2 text-left text-sm transition-colors ${
                 opt === value
-                  ? 'text-blue-300 font-semibold'
+                  ? 'text-emerald-200 font-semibold'
                   : 'text-white/70 hover:text-white hover:bg-white/10'
               }`}
               style={opt === value ? { background: 'rgba(59,130,246,0.15)' } : {}}
@@ -438,28 +438,28 @@ const BookingForm = ({ selectedDate, selectedSlot, existingBookings, user, onClo
   return (
     <div className="fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 z-[60]">
       <div className="glass-strong rounded-2xl p-6 max-w-md w-full">
-        <div className="h-px bg-gradient-to-r from-transparent via-blue-400/40 to-transparent -mx-6 mb-5" />
+        <div className="h-px bg-gradient-to-r from-transparent via-amber-400/40 to-transparent -mx-6 mb-5" />
         <h4 className="text-xl font-bold text-white mb-4">创建预约</h4>
 
         <div className="space-y-4">
           <div>
-            <label className="block text-blue-200 text-sm mb-2">会议主题 *</label>
+            <label className="block text-emerald-100 text-sm mb-2">会议主题 *</label>
             <input
               type="text"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              className="w-full px-4 py-3 glass rounded-xl text-white placeholder-white/30 focus:outline-none focus:ring-1 focus:ring-blue-500/60 border border-white/10"
+              className="w-full px-4 py-3 glass rounded-xl text-white placeholder-white/30 focus:outline-none focus:ring-1 focus:ring-emerald-500/60 border border-white/10"
               placeholder="请输入会议主题"
             />
           </div>
 
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <label className="block text-blue-200 text-sm mb-2">开始时间</label>
+              <label className="block text-emerald-100 text-sm mb-2">开始时间</label>
               <DarkSelect value={startTime} onChange={setStartTime} options={timeOptions} />
             </div>
             <div>
-              <label className="block text-blue-200 text-sm mb-2">结束时间</label>
+              <label className="block text-emerald-100 text-sm mb-2">结束时间</label>
               <DarkSelect value={endTime} onChange={setEndTime} options={timeOptions} />
             </div>
           </div>
@@ -495,7 +495,7 @@ const BookingForm = ({ selectedDate, selectedSlot, existingBookings, user, onClo
             </button>
             <button
               onClick={handleSubmit}
-              className="flex-1 px-4 py-3 bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white rounded-lg transition-all shadow-lg shadow-blue-500/50 disabled:opacity-50"
+              className="flex-1 px-4 py-3 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-lg transition-all shadow-lg shadow-emerald-500/50 disabled:opacity-50"
               disabled={loading || !!conflict}
             >
               {loading ? '创建中...' : requiresApproval ? '提交审批' : '确认预约'}

@@ -119,7 +119,7 @@ export const TimelineView = ({ selectedDate, bookings, unavailableSlots }: Timel
               pending: 'bg-yellow-400 border-yellow-500',
               approved: 'bg-green-500 border-green-600',
               rejected: 'bg-red-400 border-red-500',
-              confirmed: 'bg-blue-500 border-blue-600',
+              confirmed: 'bg-emerald-500 border-emerald-600',
               cancelled: 'bg-gray-400 border-gray-500',
             } as Record<string, string>;
 
@@ -167,8 +167,8 @@ export const TimelineView = ({ selectedDate, bookings, unavailableSlots }: Timel
       </div>
 
       {/* 提示信息 */}
-      <div className="mt-4 p-4 bg-blue-50 rounded-lg">
-        <p className="text-sm text-blue-900">
+      <div className="mt-4 p-4 bg-emerald-50 rounded-lg">
+        <p className="text-sm text-emerald-950">
           <span className="font-medium">提示：</span>
           点击空闲时段可以创建新预约。单次预约超过 2 小时需要管理员审批。
         </p>

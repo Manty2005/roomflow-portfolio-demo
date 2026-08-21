@@ -81,8 +81,8 @@ export const CalendarView = ({ selectedDate, onDateSelect, bookedDates = [] }: C
               className={`
                 aspect-square p-2 rounded-xl text-sm font-medium transition-all
                 ${isCurrentMonth ? 'hover:bg-gray-50' : 'text-gray-300 cursor-not-allowed'}
-                ${isSelected ? 'bg-blue-600 text-white hover:bg-blue-700' : ''}
-                ${isTodayDate && !isSelected ? 'bg-blue-50 text-blue-600 ring-2 ring-blue-200' : ''}
+                ${isSelected ? 'bg-emerald-600 text-white hover:bg-emerald-700' : ''}
+                ${isTodayDate && !isSelected ? 'bg-emerald-50 text-emerald-600 ring-2 ring-emerald-100' : ''}
                 ${!isSelected && !isTodayDate && isCurrentMonth ? 'text-gray-700' : ''}
                 relative
               `}
@@ -101,11 +101,11 @@ export const CalendarView = ({ selectedDate, onDateSelect, bookedDates = [] }: C
       {/* 图例 */}
       <div className="flex items-center justify-center gap-6 mt-6 pt-6 border-t border-gray-200">
         <div className="flex items-center gap-2">
-          <div className="w-3 h-3 bg-blue-600 rounded"></div>
+          <div className="w-3 h-3 bg-emerald-600 rounded"></div>
           <span className="text-sm text-gray-600">已选择</span>
         </div>
         <div className="flex items-center gap-2">
-          <div className="w-3 h-3 bg-blue-50 rounded ring-2 ring-blue-200"></div>
+          <div className="w-3 h-3 bg-emerald-50 rounded ring-2 ring-emerald-100"></div>
           <span className="text-sm text-gray-600">今天</span>
         </div>
         <div className="flex items-center gap-2">

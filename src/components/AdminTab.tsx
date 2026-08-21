@@ -111,11 +111,11 @@ export const AdminTab = () => {
     <div className="space-y-6">
       {/* Stats Card */}
       <div className="glass-card rounded-2xl p-6">
-        <div className="h-px bg-gradient-to-r from-transparent via-blue-400/40 to-transparent -mx-6 -mt-6 mb-6" />
+        <div className="h-px bg-gradient-to-r from-transparent via-amber-400/40 to-transparent -mx-6 -mt-6 mb-6" />
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-2xl font-bold text-white mb-1">审批管理</h2>
-            <p className="text-blue-300/60 text-sm">及时处理预约审批，保障会议室高效使用</p>
+            <p className="text-emerald-200/60 text-sm">及时处理预约审批，保障会议室高效使用</p>
           </div>
           {pendingCount > 0 && (
             <div className="text-center px-5 py-3 rounded-2xl" style={{background:'rgba(239,68,68,0.12)',border:'1px solid rgba(239,68,68,0.25)'}}>
@@ -133,9 +133,9 @@ export const AdminTab = () => {
           className={`px-6 py-3 rounded-xl font-medium transition-all relative ${
             filter === 'pending'
               ? 'text-white'
-              : 'glass text-blue-300 hover:text-white'
+              : 'glass text-emerald-200 hover:text-white'
           }`}
-          style={filter === 'pending' ? {background:'linear-gradient(135deg,#1d4ed8,#0ea5e9)',boxShadow:'0 4px 16px rgba(29,78,216,0.4)'} : {}}
+          style={filter === 'pending' ? {background:'linear-gradient(135deg,#047857,#d97706)',boxShadow:'0 4px 16px rgba(4,120,87,0.4)'} : {}}
         >
           待审批
           {pendingCount > 0 && (
@@ -149,9 +149,9 @@ export const AdminTab = () => {
           className={`px-6 py-3 rounded-xl font-medium transition-all ${
             filter === 'all'
               ? 'text-white'
-              : 'glass text-blue-300 hover:text-white'
+              : 'glass text-emerald-200 hover:text-white'
           }`}
-          style={filter === 'all' ? {background:'linear-gradient(135deg,#1d4ed8,#0ea5e9)',boxShadow:'0 4px 16px rgba(29,78,216,0.4)'} : {}}
+          style={filter === 'all' ? {background:'linear-gradient(135deg,#047857,#d97706)',boxShadow:'0 4px 16px rgba(4,120,87,0.4)'} : {}}
         >
           全部记录
         </button>
@@ -160,15 +160,15 @@ export const AdminTab = () => {
       {/* Approvals List */}
       {loading ? (
         <div className="glass-card rounded-2xl p-12 text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto mb-4"></div>
-          <p className="text-blue-300">加载中...</p>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-emerald-500 mx-auto mb-4"></div>
+          <p className="text-emerald-200">加载中...</p>
         </div>
       ) : filteredApprovals.length === 0 ? (
         <div className="glass-card rounded-2xl p-12 text-center">
-          <svg className="w-16 h-16 mx-auto mb-4 text-blue-400/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-16 h-16 mx-auto mb-4 text-amber-400/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
-          <p className="text-blue-300">
+          <p className="text-emerald-200">
             {filter === 'pending' ? '暂无待审批的预约' : '暂无审批记录'}
           </p>
         </div>
@@ -196,12 +196,12 @@ export const AdminTab = () => {
                 <div className="flex justify-between items-start mb-4">
                   <div className="flex-1">
                     <h3 className="text-xl font-bold text-white mb-2">{approval.title}</h3>
-                    <div className="flex items-center gap-2 text-sm text-blue-200">
+                    <div className="flex items-center gap-2 text-sm text-emerald-100">
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                       </svg>
                       <span>{approval.userName}</span>
-                      <span className="text-blue-400/50">•</span>
+                      <span className="text-amber-400/50">•</span>
                       <span>{approval.userEmail}</span>
                     </div>
                   </div>
@@ -211,13 +211,13 @@ export const AdminTab = () => {
                 </div>
 
                 <div className="grid grid-cols-3 gap-4 mb-4 text-sm">
-                  <div className="flex items-center gap-2 text-blue-200">
+                  <div className="flex items-center gap-2 text-emerald-100">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                     </svg>
                     {format(new Date(approval.startTime), 'yyyy-MM-dd')}
                   </div>
-                  <div className="flex items-center gap-2 text-blue-200">
+                  <div className="flex items-center gap-2 text-emerald-100">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
@@ -232,24 +232,24 @@ export const AdminTab = () => {
                 </div>
 
                 {approval.reason && (
-                  <div className="mb-4 p-3 rounded-xl glass border border-blue-500/20">
-                    <p className="text-sm font-medium text-blue-300 mb-1">申请理由：</p>
-                    <p className="text-sm text-blue-200">{approval.reason}</p>
+                  <div className="mb-4 p-3 rounded-xl glass border border-emerald-500/20">
+                    <p className="text-sm font-medium text-emerald-200 mb-1">申请理由：</p>
+                    <p className="text-sm text-emerald-100">{approval.reason}</p>
                   </div>
                 )}
 
                 {approval.reviewNote && (
                   <div className="mb-4 p-3 rounded-xl glass">
                     <p className="text-sm font-medium text-white mb-1">审批意见：</p>
-                    <p className="text-sm text-blue-200">{approval.reviewNote}</p>
-                    <p className="text-xs text-blue-400/70 mt-2">
+                    <p className="text-sm text-emerald-100">{approval.reviewNote}</p>
+                    <p className="text-xs text-amber-400/70 mt-2">
                       审批人：{approval.reviewerName} • {format(new Date(approval.reviewedAt!), 'yyyy-MM-dd HH:mm')}
                     </p>
                   </div>
                 )}
 
                 {isPending && (
-                  <div className="pt-4 border-t border-blue-500/20 flex gap-3">
+                  <div className="pt-4 border-t border-emerald-500/20 flex gap-3">
                     <button
                       onClick={() => handleApprove(approval, true)}
                       disabled={isProcessing}

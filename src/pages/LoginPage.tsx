@@ -15,7 +15,7 @@ export const LoginPage = () => {
         {/* 主卡片 */}
         <div className="glass-strong rounded-3xl overflow-hidden">
           {/* 顶部彩条 */}
-          <div className="h-px bg-gradient-to-r from-transparent via-blue-400/60 to-transparent" />
+          <div className="h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent" />
           
           <div className="px-8 py-10">
             {/* Logo */}
@@ -25,7 +25,7 @@ export const LoginPage = () => {
                 <span className="text-4xl">📅</span>
               </div>
               <h1 className="text-3xl font-bold text-white mb-2 tracking-tight">RoomFlow</h1>
-              <p className="text-sm text-blue-300/80">会议空间预约与审批 Demo</p>
+              <p className="text-sm text-emerald-200/80">会议空间预约与审批 Demo</p>
             </div>
 
             {/* 登录按钮 */}
@@ -33,18 +33,18 @@ export const LoginPage = () => {
               onClick={() => login('employee')}
               className="w-full font-semibold py-4 px-6 rounded-2xl transition-all text-white mb-4 flex items-center justify-center gap-2"
               style={{
-                background: 'linear-gradient(135deg, #1d4ed8, #0ea5e9)',
-                boxShadow: '0 8px 24px rgba(29,78,216,0.5)',
+                background: 'linear-gradient(135deg, #047857, #d97706)',
+                boxShadow: '0 8px 24px rgba(4,120,87,0.5)',
               }}
-              onMouseEnter={e => { (e.currentTarget as HTMLButtonElement).style.boxShadow = '0 12px 32px rgba(29,78,216,0.7)'; (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(-1px)'; }}
-              onMouseLeave={e => { (e.currentTarget as HTMLButtonElement).style.boxShadow = '0 8px 24px rgba(29,78,216,0.5)'; (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(0)'; }}
+              onMouseEnter={e => { (e.currentTarget as HTMLButtonElement).style.boxShadow = '0 12px 32px rgba(4,120,87,0.7)'; (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(-1px)'; }}
+              onMouseLeave={e => { (e.currentTarget as HTMLButtonElement).style.boxShadow = '0 8px 24px rgba(4,120,87,0.5)'; (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(0)'; }}
             >
               <span>👤</span>
               <span>以普通用户体验</span>
             </button>
             <button
               onClick={() => login('admin')}
-              className="w-full font-semibold py-3 px-6 rounded-2xl transition-all text-blue-200 glass hover:bg-white/10 flex items-center justify-center gap-2 mb-4"
+              className="w-full font-semibold py-3 px-6 rounded-2xl transition-all text-emerald-100 glass hover:bg-white/10 flex items-center justify-center gap-2 mb-4"
             >
               <span>🛡️</span>
               <span>以管理员体验</span>
@@ -69,7 +69,7 @@ export const LoginPage = () => {
                 ].map((rule, i) => (
                   <li key={i} className="flex items-start gap-2.5 text-xs text-white/60">
                     <span className="shrink-0 mt-0.5 w-4 h-4 rounded-full flex items-center justify-center text-[10px] font-bold"
-                      style={{ background: 'rgba(37,99,235,0.3)', color: '#93c5fd' }}
+                      style={{ background: 'rgba(245,158,11,0.22)', color: '#fde68a' }}
                     >{i + 1}</span>
                     {rule}
                   </li>

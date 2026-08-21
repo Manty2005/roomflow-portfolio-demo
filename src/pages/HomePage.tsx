@@ -52,7 +52,7 @@ export const HomePage = () => {
             </div>
             <div>
               <h1 className="text-lg font-bold text-white leading-tight">RoomFlow</h1>
-              <p className="text-xs text-blue-300/70">会议空间预约与审批</p>
+              <p className="text-xs text-emerald-200/70">会议空间预约与审批</p>
             </div>
           </div>
 
@@ -60,7 +60,7 @@ export const HomePage = () => {
           <div className="flex items-center gap-3">
             <div className="hidden sm:block text-right">
               <p className="text-sm font-medium text-white/90">{user?.name}</p>
-              <p className="text-xs text-blue-300/60">{user?.email}</p>
+              <p className="text-xs text-emerald-200/60">{user?.email}</p>
             </div>
             <button
               onClick={() => { resetDemoData(); window.location.reload(); }}
@@ -130,7 +130,7 @@ function TabButton({ active, onClick, icon, label, badge }: TabButtonProps) {
       onClick={onClick}
       className={`relative flex items-center gap-1.5 px-5 py-3.5 text-sm font-medium transition-all border-b-2 ${
         active
-          ? 'text-blue-300 border-blue-400'
+          ? 'text-emerald-200 border-amber-400'
           : 'text-white/50 border-transparent hover:text-white/80 hover:border-white/20'
       }`}
     >
